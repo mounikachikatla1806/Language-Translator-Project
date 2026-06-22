@@ -1,0 +1,336 @@
+Input: hi
+Language: hindi
+Output: नमस्ते
+--------------------------------------------------
+Input: hi
+Language: tamil
+Output: வணக்கம்
+--------------------------------------------------
+Input: hi
+Language: german
+Output: Hi
+--------------------------------------------------
+Input: iam mounika
+Language: german
+Output: Ich bin Monica.
+--------------------------------------------------
+Input: iam mounika
+Language: english
+Output: I am Monica.
+--------------------------------------------------
+Input: how are you
+Language: telugu
+Output: ఎలా ఉన్నావు
+--------------------------------------------------
+Input: she has learned soft skills
+Language: telugu
+Output: ఆమె సాఫ్ట్ స్కిల్స్ నేర్చుకుంది
+--------------------------------------------------
+Input: she has learned softskills
+Language: hindi
+Output: उसने सॉफ्टस्किल सीखी है
+--------------------------------------------------
+Input: how are you
+Language: hindi
+Output: आप कैसे हैं
+--------------------------------------------------
+Input: how are you
+Language: telugu
+Output: ఎలా ఉన్నావు
+--------------------------------------------------
+Input: how are you
+Language: korean
+Output: 어떻게 지내세요
+--------------------------------------------------
+Input: how are you
+Language: turkish
+Output: Nasılsın
+--------------------------------------------------
+Input: how are you
+Language: malayalam
+Output: സുഖമാണോ
+--------------------------------------------------
+Input: how are you
+Language: tamil
+Output: எப்படி இருக்கிறீர்கள்
+--------------------------------------------------
+Input: how are you
+Language: gujarati
+Output: તમે કેમ છો
+--------------------------------------------------
+Input: he has discussed the project just now
+Language: telugu
+Output: అతను ఇప్పుడే ప్రాజెక్ట్ గురించి చర్చించాడు
+--------------------------------------------------
+Input: he has discussed the project just now
+Language: hindi
+Output: उन्होंने अभी इस परियोजना पर चर्चा की है
+--------------------------------------------------
+Input: he has discussed the project just now
+Language: italian
+Output: ha discusso il progetto proprio ora
+--------------------------------------------------
+Input: he has discussed the project just now
+Language: japanese
+Output: 彼は今そのプロジェクトについて話し合ったところです
+--------------------------------------------------
+Input: he has discussed the project just now
+Language: chinese (simplified)
+Output: 他刚才讨论了这个项目
+--------------------------------------------------
+Input: he has discussed the project just now
+Language: ukrainian
+Output: він щойно обговорював проект
+--------------------------------------------------
+Input: my name is mounika
+Language: telugu
+Output: నా పేరు మౌనిక
+--------------------------------------------------
+Input: they have been forecasting future trends since may
+Language: telugu
+Output: వారు మే నుండి భవిష్యత్తు పోకడలను అంచనా వేస్తున్నారు
+--------------------------------------------------
+Input: they have been forecasting future trends since may
+Language: hindi
+Output: वे मई से भविष्य के रुझानों की भविष्यवाणी कर रहे हैं
+--------------------------------------------------
+Input: they have been forecasting future trends since may
+Language: kannada
+Output: ಅವರು ಮೇ ತಿಂಗಳಿನಿಂದ ಭವಿಷ್ಯದ ಪ್ರವೃತ್ತಿಗಳನ್ನು ಮುನ್ಸೂಚಿಸುತ್ತಿದ್ದಾರೆ
+--------------------------------------------------
+Input: i did my homework today
+Language: kannada
+Output: ನಾನು ಇಂದು ನನ್ನ ಮನೆಕೆಲಸ ಮಾಡಿದೆ
+--------------------------------------------------
+Input: i did my homework today
+Language: telugu
+Output: నేను ఈ రోజు నా హోంవర్క్ చేసాను
+--------------------------------------------------
+Input: Do they dig the pit
+Language: telugu
+Output: వారు గొయ్యి తవ్వారా
+--------------------------------------------------
+Input: I left college at 5PM
+Language: telugu
+Output: నేను సాయంత్రం 5 గంటలకు కాలేజీ నుండి బయలుదేరాను
+--------------------------------------------------
+Input: I wake up at 5 AM . I brush my teeth .I take warm water .I take shower and get ready for college .I eat breakfast and take a cup of coffee. i pack my lunch for college.
+Language: telugu
+Output: నేను ఉదయం 5 గంటలకు మేల్కొంటాను. నేను పళ్ళు తోముకుంటాను .వెచ్చని నీళ్ళు తీసుకుంటాను .నేను స్నానం చేసి కాలేజీకి రెడీ అయ్యాను .నేను బ్రేక్ ఫాస్ట్ తిని ఒక కప్పు కాఫీ తీసుకుంటాను. నేను కాలేజీకి లంచ్ ప్యాక్ చేస్తున్నాను.
+--------------------------------------------------
+Input: thet have been forecasting future trends for 3 days
+Language: english
+Output: thet have been forecasting future trends for 3 days
+--------------------------------------------------
+Input: they have been forecasting future trends for 3 days
+Language: english
+Output: they have been forecasting future trends for 3 days
+--------------------------------------------------
+Input: i have been playing chess for 30 minutes
+Language: telugu
+Output: నేను 30 నిమిషాలు చెస్ ఆడుతున్నాను
+--------------------------------------------------
+Input: i have been playing chess for 30 minutes
+Language: hindi
+Output: मैं 30 मिनट से शतरंज खेल रहा हूं
+--------------------------------------------------
+Input: i have been playing chess for 30 minutes
+Language: hindi
+Output: मैं 30 मिनट से शतरंज खेल रहा हूं
+--------------------------------------------------
+Input: where are you
+Language: telugu
+Output: మీరు ఎక్కడ ఉన్నారు
+--------------------------------------------------
+Input: where are you
+Language: hindi
+Output: आप कहां हैं
+--------------------------------------------------
+Input: where are you
+Language: telugu
+Output: మీరు ఎక్కడ ఉన్నారు
+--------------------------------------------------
+Input: how are you
+Language: hindi
+Output: आप कैसे हैं
+--------------------------------------------------
+Input: my name is mounika
+Language: hindi
+Output: मेरा नाम मौनिका है
+--------------------------------------------------
+Input: my name is mounika
+Language: telugu
+Output: నా పేరు మౌనిక
+--------------------------------------------------
+Input: hi ,how are you
+Language: telugu
+Output: హాయ్, ఎలా ఉన్నారు
+--------------------------------------------------
+Input: hi ,how are you
+Language: telugu
+Output: హాయ్, ఎలా ఉన్నారు
+--------------------------------------------------
+Input: how are you
+Language: telugu
+Output: ఎలా ఉన్నావు
+--------------------------------------------------
+Input: how are you
+Language: hindi
+Output: आप कैसे हैं
+--------------------------------------------------
+Input: how are you
+Language: malayalam
+Output: സുഖമാണോ
+--------------------------------------------------
+Input: how are you
+Language: punjabi
+Output: ਤੁਸੀ ਕਿਵੇਂ ਹੋ
+--------------------------------------------------
+Input: how are you
+Language: german
+Output: Wie geht es dir
+--------------------------------------------------
+Input: how are you
+Language: kannada
+Output: ಹೇಗಿದ್ದೀಯ
+--------------------------------------------------
+Input: how are you
+Language: tamil
+Output: எப்படி இருக்கிறீர்கள்
+--------------------------------------------------
+Input: how are you
+Language: tamil
+Output: எப்படி இருக்கிறீர்கள்
+--------------------------------------------------
+Input: how are you
+Language: telugu
+Output: ఎలా ఉన్నావు
+--------------------------------------------------
+Input: how are you
+Language: hindi
+Output: आप कैसे हैं
+--------------------------------------------------
+Input: how are you
+Language: malayalam
+Output: സുഖമാണോ
+--------------------------------------------------
+Input: how are you
+Language: urdu
+Output: آپ کیسے ہیں
+--------------------------------------------------
+Input: how are you
+Language: chinese (simplified)
+Output: 你好吗
+--------------------------------------------------
+Input: velmin
+Language: telugu
+Output: వెల్మిన్
+--------------------------------------------------
+Input: you are the important person for me
+Language: telugu
+Output: మీరు నాకు ముఖ్యమైన వ్యక్తి
+--------------------------------------------------
+Input: you are the important person for me
+Language: hindi
+Output: आप मेरे लिए महत्वपूर्ण व्यक्ति हैं
+--------------------------------------------------
+Input: birds
+Language: hindi
+Output: पक्षियों
+--------------------------------------------------
+Input: birds
+Language: telugu
+Output: పక్షులు
+--------------------------------------------------
+Input: Artificial Intelligence is transforming the world.
+Language: telugu
+Output: ఆర్టిఫిషియల్ ఇంటెలిజెన్స్ ప్రపంచాన్ని మార్చేస్తోంది.
+--------------------------------------------------
+Input: artificial intelligence is transforming the world
+Language: telugu
+Output: కృత్రిమ మేధస్సు ప్రపంచాన్ని మారుస్తుంది
+--------------------------------------------------
+Input: artificial intelligence is transforming the world
+Language: hindi
+Output: कृत्रिम बुद्धिमत्ता दुनिया को बदल रही है
+--------------------------------------------------
+Input: Artificial Intelligence is transforming the world.
+Language: hindi
+Output: आर्टिफिशियल इंटेलिजेंस दुनिया को बदल रहा है।
+--------------------------------------------------
+Input: Artificial Intelligence is transforming the world.
+Language: telugu
+Output: ఆర్టిఫిషియల్ ఇంటెలిజెన్స్ ప్రపంచాన్ని మార్చేస్తోంది.
+--------------------------------------------------
+Input: Artificial intelligence is transforming the world
+Language: telugu
+Output: కృత్రిమ మేధస్సు ప్రపంచాన్ని మారుస్తుంది
+--------------------------------------------------
+Input: Artificial Intelligence is transforming the world
+Language: telugu
+Output: ఆర్టిఫిషియల్ ఇంటెలిజెన్స్ ప్రపంచాన్ని మార్చేస్తోంది
+--------------------------------------------------
+Input: Artificial Intelligence is transforming the world
+Language: hindi
+Output: आर्टिफिशियल इंटेलिजेंस दुनिया को बदल रहा है
+--------------------------------------------------
+Input: Artificial Intelligence is transforming the world
+Language: tamil
+Output: செயற்கை நுண்ணறிவு உலகை மாற்றுகிறது
+--------------------------------------------------
+Input: Artificial Intelligence is transforming the world
+Language: gujarati
+Output: આર્ટિફિશિયલ ઈન્ટેલિજન્સ દુનિયાને બદલી રહી છે
+--------------------------------------------------
+Input: Artificial Intelligence is transforming the world
+Language: ukrainian
+Output: Штучний інтелект змінює світ
+--------------------------------------------------
+Input: how are you
+Language: ukrainian
+Output: як справи
+--------------------------------------------------
+Input: how are you
+Language: telugu
+Output: ఎలా ఉన్నావు
+--------------------------------------------------
+Input: how are you
+Language: hindi
+Output: आप कैसे हैं
+--------------------------------------------------
+Input: Artificial intelligence is transforming the world
+Language: telugu
+Output: కృత్రిమ మేధస్సు ప్రపంచాన్ని మారుస్తుంది
+--------------------------------------------------
+Input: Artificial Intelligence is transforming the world
+Language: telugu
+Output: ఆర్టిఫిషియల్ ఇంటెలిజెన్స్ ప్రపంచాన్ని మార్చేస్తోంది
+--------------------------------------------------
+Input: Artificial Intelligence is transforming the world
+Language: hindi
+Output: आर्टिफिशियल इंटेलिजेंस दुनिया को बदल रहा है
+--------------------------------------------------
+Input: Artificial Intelligence is transforming the world
+Language: kannada
+Output: ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆ ಜಗತ್ತನ್ನು ಬದಲಾಯಿಸುತ್ತಿದೆ
+--------------------------------------------------
+Input: Artificial Intelligence is transforming the world
+Language: malayalam
+Output: ആർട്ടിഫിഷ്യൽ ഇൻ്റലിജൻസ് ലോകത്തെ മാറ്റിമറിക്കുന്നു
+--------------------------------------------------
+Input: how are you
+Language: malayalam
+Output: സുഖമാണോ
+--------------------------------------------------
+Input: how are you
+Language: spanish
+Output: Cómo estás
+--------------------------------------------------
+Input: how are you
+Language: german
+Output: Wie geht es dir
+--------------------------------------------------
+Input: how are you
+Language: chinese (simplified)
+Output: 你好吗
+--------------------------------------------------

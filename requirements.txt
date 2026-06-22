@@ -1,0 +1,6 @@
+customtkinter==5.2.2
+deep-translator==1.11.4
+pyperclip==1.11.0
+gtts==2.5.4
+playsound==1.2.2
+SpeechRecognition==3.16.1
